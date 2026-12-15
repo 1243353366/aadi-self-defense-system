@@ -84,3 +84,6 @@ For witnesses and reports: obtain accurate account, separate direct observations
 
 ## Off-center
 Move to vacate space. The limb they throw is one less thing defending them, especially when untrained wild swings expose liver or kidney side. Off-center movement denies clean line, reads weight shift, and creates exit/control angles. Body-shot vulnerability is observation, not permission; proportionality and imminence still govern.
+
+## Pace and initiative
+Occasionally flip the terms: take initiative, let uncertainty work, then slow it down. Pace should be abrupt, like a yoyo: pressure, pause, angle, pressure. Uncertainty can panic an untrained attacker and expose structure. Legal boundary: initiative in timing is not becoming initial aggressor; unlawful first force, pursuit after threat stops, or disproportionate escalation can destroy self-defense claim.
