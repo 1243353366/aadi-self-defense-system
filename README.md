@@ -55,3 +55,14 @@ Static only. No code to run.
 Use FATE/SIGMIT/PACE defensively: identify forces, agency, threats, environment; remove reward; document; shift venue to documented/public/professional channels; become boring/unrewarding; consistent boundaries; delay when depleting; hard legal/safety escalation only through authorities/counsel when threat is real.
 
 No-contact and grey rock are boundaries, not puzzles to break. Do not hunt vulnerabilities, flood bureaucracy to force contact, plant false errors, probe proxies, map dependencies for leverage, or make silence expensive. If someone disengaged, respect it. If you need disengagement, starve reaction, preserve evidence, use formal channels, and exit.
+
+## Protective shadow graph
+Shadow graph = influence map: who trusts, fears, approves, avoids, gatekeeps, vetoes. Ecosystem = dependency map: who needs whom for money, status, validation, access, safety. Overlay is signal.
+
+Layers: surface graph (official), shadow graph (functional), phantom graph (inferred from timing, silence, correlation, missing data). Phantom edges are probabilistic, never identity proof. Edges matter more than nodes; centrality can beat authority; keystone nodes stabilize or collapse systems.
+
+Node obligation: high-obligation nodes have assets, routines, family/institutional liability and usually constrain escalation. Low-obligation nodes can push risk because consequences land elsewhere. Use this to find exits and safety windows, not pressure points to exploit.
+
+FINIT constraints, SOCINT alignments, HUMINT fractures, FATE stress-response, OCEAN temperament, SIGMIT interpretation. High-gain distress signals trigger support, load reduction, grounding, or safety planning, not exploitation.
+
+Protective use only: map your own exposure, contact-graph leakage, metadata, compartmentalization, aliases, standardized Tor use, Faraday shielding, documentation with chain of custody, public-records/FOIA where lawful, authorities/counsel for real threats. No phantom signals, fabricated leaks, synthetic personas, facial-recognition correlation, BSSID/Bluetooth identification, beacon traps, shell piercing to pin residences, floating-box surveillance, chaff/poisoning, or network fragmentation attacks.
