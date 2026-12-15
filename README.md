@@ -1,0 +1,57 @@
+# Self Defense System
+
+Designed by Aadi Shankar. Martial artist and behavior profiler. Self taught.
+
+Legal notice: I am not legally liable for actions taken outside of a survival and self defense scope. This is fully intended to one day save someone's life and this shouldn't be taken as an endorsement of violence. Some subject matter might make you uncomfortable. Reader discretion is advised.
+
+## Disclaimer: Purpose and Ethical Scope
+This document is not an endorsement of violence or a manual for combat. It is a survival guide designed for situations of imminent harm, where escape or protection of life is the only option. Its purpose is psychological readiness, situational awareness, and ethical decision-making under threat, not physical aggression. De-escalation, avoidance, proportionality, lawful boundaries, and post-incident accountability are the highest priorities. Never use this to justify preemptive violence, retaliation, or action outside legitimate self-defense.
+
+Before using anything here, ask: Is this genuine survival or anger calling itself justified? Would my calm self make this decision? Am I acting with discretion or performing? Rest and recovery are part of the system; a depleted person has degraded judgment.
+
+## Core stack
+- OODA: Observe, Orient, Decide, Act. Slow the loop; observation before interpretation.
+- SIGMIT: Signals, Intent, Gaps, Motives, Interpretation, Trajectory. Read pattern and trajectory, not single tells.
+- FATE: Framework, Affect, Trigger, Environment. Context before judgment.
+- PACE: Purpose, Analysis, Conclusion, Execution. Smallest effective intervention.
+
+Relational choices are harder to fake than tone: who they run to, recruit, avoid, perform for, hide behind. Fear recruits safety. Ego recruits audience.
+
+## Research notes
+- Indirect aggression (rumors, triangulation, exclusion) is a low-cost alternative when direct aggression costs too much; aim is status/belonging harm. Function first, diagnosis never.
+- Polyvagal/ANS language is shorthand, not anatomy proof; physiological premises are contested. Mobilization, shutdown, and social engagement describe states, not certain nerve-branch decoders.
+- Micro-expressions do not reliably detect deception; human lie detection averages near chance. Incongruence is a prompt for questions, not a verdict.
+- Criminal profiling: pattern-to-pattern case linkage is stronger than pattern-to-biography. Profile claims need grounds, warrant, backing, rebuttal, and falsifiability.
+- Martial arts training does not uniformly reduce aggression; effects depend on discipline, structure, instructor, and context. Pressure testing, distance, timing, base, and exit transfer better than fantasy technique.
+- Behavioral baseline: mean/median/mode describe normal; range/variance/deviation describe instability. React to signal deviation, not noise. Human behavior is not stable likelihood ratios; pre-attack indicators are context-dependent and high false-positive. Treat this document as probabilistic.
+- Bayes: prior base rate, likelihood, and false-positive rate update belief. Low false-positive signals matter; loud noise usually does not. Never let math theater replace escape, compliance when safer, or calling emergency services.
+
+## Threat tiers
+Tier 0 no threat. Tier 1 ambiguous proximity/staring/blocking. Tier 2 social aggression, baiting, crowding: stay in soft intervention longer than feels natural. Tier 3 imminent danger: escape first, protect life, stop when safe, get help.
+
+Soft intervention: mirror tempo without matching hostility, catch and release, label emotion, open exits, buy time. Conflict-enjoyer warning: over-matching ignites; match briefly to connect, then lead down.
+
+## Weapons principle
+Escape or comply when safer. Do not chase disarms from text. Weapon encounters are extreme danger and require professional training; this static document does not teach step-by-step disarmament, joint breaking, choking, eye/throat targeting, or diagnosis-based vulnerability exploitation.
+
+## Post-incident
+Call emergency services. Give medical aid within training. Report perception of danger, attempts to disengage, intent to protect, and stopping when safe. Do not brag, speculate motives, or perform calm. Be honest; adrenaline is normal. Laws vary; get legal counsel.
+
+## Medical basics
+Unconscious person: call emergency services, check breathing, recovery position if breathing normally, CPR if trained and not breathing, protect neck/spine, watch for internal bleeding signs, keep warm, monitor breathing, no food/water/alcohol, do not shake or pull tongue.
+
+## Grounding and emotional control
+Sink toes, use temperature/cold, flex glutes, rise to full height, go outside or gym. Name emotion, visualize it, laugh a little for stress, music, move forward. Anger is fuel; redirect it.
+
+## Authorship / stylometry merge
+Translation destroys much lexical/syntactic surface but preserves propositional content, argument structure, conceptual framing, and information structure. LLM text may show distributional smoothness, low burstiness, and syntactic hyper-optimization, but stylistic evidence is never provenance without corroboration. Cognitive style leaks through structure; anonymizing cognition changes content.
+
+## Hunt / SERE / counter-surveillance note
+Treat awareness as a hunt for exits, witnesses, cameras, cover, and help, not people. Counter-surveillance here means noticing being followed, changing route to public safety, preserving evidence, and contacting authorities. No retaliation, no provocation, no profiling or discrimination.
+
+Static only. No code to run.
+
+## Making someone disengage, safely
+Use FATE/SIGMIT/PACE defensively: identify forces, agency, threats, environment; remove reward; document; shift venue to documented/public/professional channels; become boring/unrewarding; consistent boundaries; delay when depleting; hard legal/safety escalation only through authorities/counsel when threat is real.
+
+No-contact and grey rock are boundaries, not puzzles to break. Do not hunt vulnerabilities, flood bureaucracy to force contact, plant false errors, probe proxies, map dependencies for leverage, or make silence expensive. If someone disengaged, respect it. If you need disengagement, starve reaction, preserve evidence, use formal channels, and exit.
