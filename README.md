@@ -87,3 +87,10 @@ Move to vacate space. The limb they throw is one less thing defending them, espe
 
 ## Pace and initiative
 Occasionally flip the terms: take initiative, let uncertainty work, then slow it down. Pace should be abrupt, like a yoyo: pressure, pause, angle, pressure. Uncertainty can panic an untrained attacker and expose structure. Legal boundary: initiative in timing is not becoming initial aggressor; unlawful first force, pursuit after threat stops, or disproportionate escalation can destroy self-defense claim.
+
+## Layman summary
+Tai sabaki: move your body out of the line. Kuzushi: break their balance. Maai: control distance and angles. Kyo-jitsu: show weakness or strength to change what they expect. Metsuke: see broadly and manage attention.
+
+Redirect force instead of meeting it head-on. Use environment lawfully and proportionally: wall, ground/dirt, obstacles, barriers, exits; never use another person as a shield. Control chaos by changing angle, pace, distance, and balance.
+
+Pair with Silat: low angles, off-line entries, sweeps/structure disruption, close-range control, exit. Attack what props them up — balance, base, posture, timing, confidence, support structure — not the tool/weapon itself. Weapon still means escape/comply first; do not chase disarms.
