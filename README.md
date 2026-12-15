@@ -74,3 +74,10 @@ Mobile, interception-oriented, pressure-capable fighting. Not trading blows or a
 Law and wiring are different. Proportionality governs. Most U.S. claims require: not initial aggressor, imminent unlawful threat, honest and reasonable belief force is necessary, and proportional force. Non-deadly force answers imminent unlawful force. Deadly force, meaning force likely to cause death or great bodily harm, generally requires reasonable belief it is necessary to prevent imminent death, great bodily harm, sexual assault, or certain violent felonies depending jurisdiction.
 
 Michigan: MCL 780.972 allows a person not engaged in a crime, anywhere they have a legal right to be, no duty to retreat, to use non-deadly force against imminent unlawful force, and deadly force only with honest and reasonable belief it is necessary to prevent imminent death, great bodily harm, or sexual assault. MCL 780.951 castle presumption is rebuttable and fact-specific. Stand-your-ground does not make disproportionate force reasonable, protect initial aggressors, or replace imminence. Other states differ, including duty-to-retreat rules. Stop when threat stops; get counsel.
+
+## Witness management
+Don't bother trying to appear calm. Trauma and rage both jack you up; be honest that you were responding to an imminent threat. Separate emotional regulation from emotional presentation: don't perform calmness, maintain behavioral control.
+
+Calmness is not credibility. Acute stress can produce elevated heart rate, trembling, rapid speech, anger, disorganized recollection, and hypervigilance. Visible distress is not proof of truth; anger is not proof of aggression; composure is not proof of honesty.
+
+For witnesses and reports: obtain accurate account, separate direct observations from interpretations, establish chronology without forcing certainty, record uncertainty and memory gaps, do not demand calm before listening. Safety, distance, and help first; emotional honesty does not let adrenaline decide.
