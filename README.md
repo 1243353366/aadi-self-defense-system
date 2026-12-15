@@ -81,3 +81,6 @@ Don't bother trying to appear calm. Trauma and rage both jack you up; be honest 
 Calmness is not credibility. Acute stress can produce elevated heart rate, trembling, rapid speech, anger, disorganized recollection, and hypervigilance. Visible distress is not proof of truth; anger is not proof of aggression; composure is not proof of honesty.
 
 For witnesses and reports: obtain accurate account, separate direct observations from interpretations, establish chronology without forcing certainty, record uncertainty and memory gaps, do not demand calm before listening. Safety, distance, and help first; emotional honesty does not let adrenaline decide.
+
+## Off-center
+Move to vacate space. The limb they throw is one less thing defending them, especially when untrained wild swings expose liver or kidney side. Off-center movement denies clean line, reads weight shift, and creates exit/control angles. Body-shot vulnerability is observation, not permission; proportionality and imminence still govern.
